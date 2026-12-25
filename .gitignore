@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+
+# Real authorised/identifiable school data must never be committed.
+data_tables/real/
+data_private/
+*.key
+*.pem
+*~$*
+
