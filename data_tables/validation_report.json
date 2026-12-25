@@ -1,0 +1,111 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "students": {
+      "rows": 360,
+      "columns": [
+        "study_id",
+        "grade",
+        "class_code",
+        "school_term",
+        "enrollment_status",
+        "notes_code"
+      ]
+    },
+    "stage_assessments": {
+      "rows": 2880,
+      "columns": [
+        "record_id",
+        "study_id",
+        "test_date",
+        "school_week",
+        "test_type",
+        "knowledge_module",
+        "full_score",
+        "score",
+        "absent_flag",
+        "absent_reason"
+      ]
+    },
+    "homework_records": {
+      "rows": 6480,
+      "columns": [
+        "record_id",
+        "study_id",
+        "assign_date",
+        "due_date",
+        "submitted_date",
+        "status",
+        "score",
+        "grade_level",
+        "correction_status"
+      ]
+    },
+    "attendance_records": {
+      "rows": 20880,
+      "columns": [
+        "record_id",
+        "study_id",
+        "att_date",
+        "period",
+        "attendance_status",
+        "excused_flag",
+        "reason_category"
+      ]
+    },
+    "classroom_observations": {
+      "rows": 6226,
+      "columns": [
+        "record_id",
+        "study_id",
+        "observe_date",
+        "observer_role",
+        "participation_level",
+        "focus_level",
+        "classwork_completion",
+        "asking_help_level"
+      ]
+    },
+    "support_records": {
+      "rows": 158,
+      "columns": [
+        "record_id",
+        "study_id",
+        "record_date",
+        "record_type",
+        "focus_area",
+        "duration_minutes",
+        "follow_up_flag",
+        "brief_code"
+      ]
+    },
+    "exam_scores": {
+      "rows": 720,
+      "columns": [
+        "study_id",
+        "academic_year",
+        "school_term",
+        "exam_type",
+        "exam_date",
+        "full_score",
+        "score",
+        "official_pass_line",
+        "absent_flag",
+        "absent_reason",
+        "pass_label"
+      ]
+    },
+    "label_summary": {
+      "midterm_observed": 357,
+      "midterm_absent": 3,
+      "midterm_low": 67,
+      "final_observed": 356,
+      "final_absent": 4,
+      "final_low": 75
+    }
+  }
+}

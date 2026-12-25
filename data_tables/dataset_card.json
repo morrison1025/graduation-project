@@ -1,0 +1,80 @@
+{
+  "schema_version": "offline-ew-data-v0.1",
+  "is_synthetic": true,
+  "synthetic_only": true,
+  "warning": "全部为确定性算法生成的虚拟学生数据，仅用于开发/测试数据与模型流程；不得作为真实研究发现或真实学生信息。",
+  "seed": 20261225,
+  "student_count": 360,
+  "class_count": 6,
+  "term_start": "2026-09-07",
+  "term_end": "2027-01-24",
+  "midterm_date": "2026-11-13",
+  "final_date": "2027-01-22",
+  "official_pass_line_demo": 60.0,
+  "tasks": [
+    {
+      "task_id": "midterm",
+      "task_name": "期中低分风险",
+      "target_exam": "期中",
+      "prediction_cutoff_date": "2026-10-30",
+      "target_exam_date": "2026-11-13",
+      "lead_days": 14,
+      "label_definition": "期中数学成绩低于学校正式合格线",
+      "input_window": "学期开始至2026-10-30（含当日）已记录的线下学习数据；不得使用期中及之后记录",
+      "status": "合成演示配置；真实时点待学校校历与导师确认"
+    },
+    {
+      "task_id": "final",
+      "task_name": "期末低分风险",
+      "target_exam": "期末",
+      "prediction_cutoff_date": "2027-01-08",
+      "target_exam_date": "2027-01-22",
+      "lead_days": 14,
+      "label_definition": "期末数学成绩低于学校正式合格线",
+      "input_window": "学期开始至2027-01-08（含当日）已记录的线下学习数据；可用期中成绩及期中后、截止日前记录",
+      "status": "合成演示配置；真实时点待学校校历与导师确认"
+    }
+  ],
+  "table_rows": {
+    "students": 360,
+    "stage_assessments": 2880,
+    "homework_records": 6480,
+    "attendance_records": 20880,
+    "classroom_observations": 6226,
+    "support_records": 158,
+    "exam_scores": 720
+  },
+  "label_summary": {
+    "midterm_observed": 357,
+    "midterm_absent": 3,
+    "midterm_low_score": 67,
+    "midterm_prevalence": 0.1876750700280112,
+    "final_observed": 356,
+    "final_absent": 4,
+    "final_low_score": 75,
+    "final_prevalence": 0.21067415730337077
+  },
+  "generated_at_utc": "2026-12-25T02:58:33+00:00",
+  "package_version": "0.1.0",
+  "csv_sha256": {
+    "students.csv": "a61687d18c74fbcff387801b2e7443d64c4f3a9de95ffd6870194a6aa4b7cc11",
+    "stage_assessments.csv": "af77bb9ec10ac96c1d7d5770ee62fa598feb5640189bc089b0c1c90648491f2f",
+    "homework_records.csv": "1771f95608d76cd4a6c7a23be54e69f6fa84eea932230ee0ee9f7be05290aeda",
+    "attendance_records.csv": "187e12495f829627def2eff6999f9f00f0b6e1e9ef0315c980654feec06ebfcc",
+    "classroom_observations.csv": "2dd8033996d4f087d7aad418dd745cc301bdf4c4d39ec536aeac5d41f2531e41",
+    "support_records.csv": "f5006e3cc345a55d8bb7ffafdf624f1a453a50728669d3ee0d51f7a6bd877741",
+    "exam_scores.csv": "f7a4d0d3e5984fe963fd33293dbebb73f4c460b179ac098b5807505d91b81b6b"
+  },
+  "validation_ok": true,
+  "sqlite_file": "offline_learning_demo.sqlite3",
+  "sqlite_row_counts": {
+    "students": 360,
+    "stage_assessments": 2880,
+    "homework_records": 6480,
+    "attendance_records": 20880,
+    "classroom_observations": 6226,
+    "support_records": 158,
+    "exam_scores": 720,
+    "task_windows": 2
+  }
+}
